@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">RelativeLayout</string>
+    <string name="title">RelativeLayout Demo</string>
+    <string name="name_label">Name:</string>
+    <string name="name_hint">Enter your name</string>
+    <string name="course_label">Course:</string>
+    <string name="course_hint">Enter course name</string>
+    <string name="show_button">Show Output</string>
+    <string name="result_text">Output will appear here</string>
+</resources>
